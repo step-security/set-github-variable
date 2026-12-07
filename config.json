@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "mmoyaferrer/set-github-variable",
+    "synced_tag": "v1.0.0",
+    "synced_commit": "dc880eda800cf0f5332f5b4a5730e86327b96815",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@1.22.22",
+    "node_version": "24",
+    "script": "build"
+  }
+}
